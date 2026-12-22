@@ -1,0 +1,4 @@
+# Dell packages (proprietary) are not published: download them from Dell (see packages/README.md)
+# Paquets Dell (propriétaires) non publiés : à télécharger chez Dell (voir packages/README.fr.md)
+packages/dcism_*.deb
+packages/dcism-osc_*.deb
